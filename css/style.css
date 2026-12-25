@@ -1,0 +1,187 @@
+* {
+  margin: 0;
+  padding: o;
+}
+.body {
+  background: rgba(255, 255, 255, 1);
+  width: 1152px;
+  height: 2041px;
+}
+.header {
+  display: flex;
+  justify-content: end;
+  gap: 50px;
+  margin: 50px;
+  margin-right: 500px;
+}
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  button {
+    width: 208px;
+    height: 47px;
+    top: 477px;
+    left: 148px;
+    opacity: 1;
+    border-radius: 2px;
+    border: none;
+    background: rgba(255, 100, 100, 1);
+    margin-left: -800px;
+    color: rgba(255, 255, 255, 1);
+    margin-top: 30px;
+  }
+  h1 {
+    font-family: Heebo;
+    font-weight: 700px;
+    font-size: 100px;
+    line-height: 60px;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 60px;
+    color: rgba(33, 36, 61, 1);
+    margin-top: 300px;
+    margin-left: -620px;
+  }
+  p {
+    width: 497px;
+    height: 66px;
+    top: 373px;
+    left: 148px;
+    margin-left: -500px;
+    margin-top: 40px;
+  }
+}
+.hero1 {
+  display: flex;
+  justify-content: end;
+  margin-right: 500px;
+  margin-top: -250px;
+}
+.tip {
+  width: 1152px;
+  height: 396px;
+  top: 595px;
+  background: rgba(237, 247, 250, 1);
+  margin-top: 80px;
+  margin-left: 400px;
+  .tip1 {
+    display: flex;
+    justify-content: space-around;
+    gap: 400px;
+    h2 {
+      font-family: Heebo;
+      font-weight: 400;
+      font-size: 22px;
+      line-height: 60px;
+      vertical-align: bottom;
+      color: rgba(33, 36, 61, 1);
+      margin-top: 10px;
+    }
+    h3 {
+      font-family: Heebo;
+      font-weight: 400;
+      font-size: 16px;
+      leading-trim: NONE;
+      line-height: 100%;
+      color: rgba(0, 168, 204, 1);
+      margin-top: 30px;
+    }
+  }
+}
+.tip2 {
+  width: 418px;
+  height: 295px;
+  top: 664px;
+  left: 148px;
+  opacity: 1;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 1);
+
+  .tip3 {
+    font-family: Heebo;
+    font-weight: 700;
+    font-size: 13px;
+    margin: 20px;
+  }
+  .tip4 {
+    display: flex;
+    justify-content: space-around;
+    font-family: Heebo;
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: 80px;
+  }
+  .tip5 {
+    margin-top: 30px;
+    font-family: Heebo;
+    font-weight: 400;
+    font-size: 18px;
+    display: flex;
+    margin-left: 30px;
+  }
+}
+
+.from {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+.card5 {
+  display: flex;
+  justify-content: center;
+  margin-top: -200px;
+  margin-left: 30px;
+}
+.card1 {
+  margin-left: 530px;
+  margin-top: 30px;
+}
+.card2 {
+  margin-left: 530px;
+  margin-top: 70px;
+}
+.card3 {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-right: 100px;
+  margin-top: 30px;
+  h2 {
+    font-family: Heebo;
+    font-weight: 400;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    color:rgba(134, 149, 164, 1);
+
+  }
+
+  button {
+    width: 62px;
+    height: 25px;
+    top: 1141px;
+    left: 410px;
+    border-radius: 16px;
+    color: white;
+    background: rgba(20, 40, 80, 1);
+    border: none;
+  }
+}
+.card4 {
+  display: flex;
+  justify-content: center;
+  margin-left: 200px;
+  margin-top: 30px;
+}
+.touch2{
+display: flex;
+justify-content: center;
+gap: 50px;
+margin-top: 200px;
+}
+.touch3{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
